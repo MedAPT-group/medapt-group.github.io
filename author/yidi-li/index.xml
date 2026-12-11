@@ -2,21 +2,21 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Yidi Li | Xia Li</title>
-    <link>https://medapt-group.github.io/author/yidi-li/</link>
-      <atom:link href="https://medapt-group.github.io/author/yidi-li/index.xml" rel="self" type="application/rss+xml" />
+    <link>https://medapt.cn/author/yidi-li/</link>
+      <atom:link href="https://medapt.cn/author/yidi-li/index.xml" rel="self" type="application/rss+xml" />
     <description>Yidi Li</description>
     <generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Wed, 01 Oct 2025 00:00:00 +0800</lastBuildDate>
     <image>
-      <url>https://medapt-group.github.io/media/icon_hu39a32f9102cb92320ca7331106f3a05c_181925_512x512_fill_lanczos_center_3.png</url>
+      <url>https://medapt.cn/media/icon_hu39a32f9102cb92320ca7331106f3a05c_181925_512x512_fill_lanczos_center_3.png</url>
       <title>Yidi Li</title>
-      <link>https://medapt-group.github.io/author/yidi-li/</link>
+      <link>https://medapt.cn/author/yidi-li/</link>
     </image>
     
     <item>
       <title>Enhancing Brain MRI Super-Resolution Through Multi-Slice Aware Matching and Fusion</title>
-      <link>https://medapt-group.github.io/publication/caai25-msamf-sr/</link>
+      <link>https://medapt.cn/publication/caai25-msamf-sr/</link>
       <pubDate>Wed, 01 Oct 2025 00:00:00 +0800</pubDate>
-      <guid>https://medapt-group.github.io/publication/caai25-msamf-sr/</guid>
+      <guid>https://medapt.cn/publication/caai25-msamf-sr/</guid>
       <description></description>
     </item>
     
